@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# API keys and environment variables
+.env
+.env.*
+!.env.example
+
+# Temporary files
+temp_*.png
+*.log
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
